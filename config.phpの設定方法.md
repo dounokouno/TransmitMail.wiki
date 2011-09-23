@@ -2,11 +2,11 @@
 
 ## 送信先メールアドレス
 
-define('TO_EMAIL', 'info@example.jp');
+`define('TO_EMAIL', 'info@example.jp');`
 
 ## 送信メール件名
 
-define('TO_SUBJECT', '［株式会社テスト］お問い合わせ');
+`define('TO_SUBJECT', '［株式会社テスト］お問い合わせ');`
 
 ## 自動返信
 
