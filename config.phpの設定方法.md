@@ -10,28 +10,28 @@
 
 ## 自動返信
 
-define('AUTO_REPLY', true);
+`define('AUTO_REPLY', true);`
 
 true=>自動返信する、false=>自動返信しない
 
-自動返信メールは「<input type="text" name="メールアドレス" />」のvalue値宛に送信されます。
+自動返信メールは「`<input type="text" name="メールアドレス" />`」のvalue値宛に送信されます。
 
 ## 自動返信メールの件名
 
-define(AUTO_REPLY_SUBJECT, '');
+`define(AUTO_REPLY_SUBJECT, '');`
 
 空の場合は送信メール件名が設定されます。
 
 ## 自動返信メールの送信元メールアドレス
 
-define('AUTO_REPLY_FROM_EMAIL', '');
+`define('AUTO_REPLY_FROM_EMAIL', '');`
 
 空の場合は送信先メールアドレスが設定されます。
 「システム上のメール送信元」と「自動返信メールの送信元」（返信先）を分けたい場合などにご利用ください。
 
 ## アクセス拒否
 
-define('DENY_HOST', '');
+`define('DENY_HOST', '');`
 
 拒否ホスト名またはIPアドレスを正規表現で記述（複数あれば「|」（パイプ）で区切る）
 例1）前方一致は先頭に ^ をつける → ^192.168.1.*
