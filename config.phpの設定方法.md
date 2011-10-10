@@ -14,7 +14,11 @@
 
 true=>自動返信する、false=>自動返信しない
 
-自動返信メールは `<input type="text" name="メールアドレス" />` のvalue値宛に送信されます。
+## 自動返信メールの宛先
+
+    define('AUTO_REPLY_EMAIL', 'メールアドレス');
+
+上記の場合、入力画面の `<input type="text" name="メールアドレス" />` の value値宛に送信されます。
 
 ## 自動返信メールの件名
 
