@@ -4,6 +4,8 @@
 
     define('TO_EMAIL', 'info@example.jp');
 
+複数の宛先に送信する場合、 `define('TO_EMAIL', 'info@example.jp,test@example.jp');` と書く。
+
 ## 送信メール件名
 
     define('TO_SUBJECT', '［株式会社テスト］お問い合わせ');
