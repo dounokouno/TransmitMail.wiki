@@ -4,7 +4,7 @@
 
     define('TO_EMAIL', 'info@example.jp');
 
-複数の宛先に送信する場合、 `define('TO_EMAIL', 'info@example.jp,test@example.jp');` と書く。
+複数の宛先に送信する場合、 `define('TO_EMAIL', 'info@example.jp,test@example.jp');` と書きます。
 
 ## 送信メール件名
 
@@ -35,6 +35,50 @@ true=>自動返信する、false=>自動返信しない
 空の場合は送信先メールアドレスが設定されます。
 
 「システム上のメール送信元」と「自動返信メールの送信元」（返信先）を分けたい場合などにご利用ください。
+
+## チェックモード
+
+    define('CHECK_MODE', true);
+
+true=>チェックモードを利用する、false=>チェックモードを利用しない
+
+セキュリティ上、チェックモードを表示したくない場合は `false` にしてください。  
+（といっても、チェックモードで表示される情報はそれほど重要なものは無いと思います。）
+
+## ファイル添付
+
+    define('FILE', true);
+
+true=>ファイル添付機能を有効にする、false=>ファイル添付機能を無効にする
+
+## ファイル添付を許可する拡張子
+
+    define('FILE_ALLOW_EXTENSION', 'gif,jpg,jpeg,png');
+
+カンマ区切りで複数の拡張子を設定可能です。
+
+* 例1）画像 → gif,jpg,jpeg,png
+* 例2）Office系 → doc,docx,xls,xlsx,ppt,pptx
+
+# ファイル添付の1ファイルの上限サイズ（Byte）
+
+    define('FILE_MAX_SIZE', 512000);
+
+* 例）512000Bytes = 500KB
+
+# 添付ファイルのファイル保存期間（秒）
+
+    define('FILE_RETENTION_PERIOD', 1800);
+
+* 例）30分 = 1800秒
+
+上記で設定した期間を過ぎると、一時保存ファイルにアクセスできなくなります。
+
+# CSVファイル出力
+
+    define('CSV_OUTPUT', false);
+
+true=>CSV出力を利用する、false=>CSV出力を利用しない
 
 ## アクセス拒否
 
