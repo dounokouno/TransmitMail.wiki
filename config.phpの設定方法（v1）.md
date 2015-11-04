@@ -1,36 +1,48 @@
-# config.phpの設定方法
+# config.php の設定方法
 
 ## 送信先メールアドレス
 
-    define('TO_EMAIL', 'info@example.jp');
+```php
+define('TO_EMAIL', 'info@example.jp');
+```
 
 複数の宛先に送信する場合、 `define('TO_EMAIL', 'info@example.jp,test@example.jp');` と書きます。
 
 ## 送信メール件名
 
-    define('TO_SUBJECT', '［株式会社テスト］お問い合わせ');
+```php
+define('TO_SUBJECT', '［株式会社テスト］お問い合わせ');
+```
 
 ## 自動返信
 
-    define('AUTO_REPLY', true);
+```php
+define('AUTO_REPLY', true);
+```
 
 true=>自動返信する、false=>自動返信しない
 
 ## 自動返信メールの宛先
 
-    define('AUTO_REPLY_EMAIL', 'メールアドレス');
+```php
+define('AUTO_REPLY_EMAIL', 'メールアドレス');
+```
 
-上記の場合、入力画面の `<input type="text" name="メールアドレス" />` の value 宛に送信されます。
+上記の場合、入力画面の `<input type="text" name="メールアドレス">` の value 宛に送信されます。
 
 ## 自動返信メールの件名
 
-    define(AUTO_REPLY_SUBJECT, '');
+```php
+define(AUTO_REPLY_SUBJECT, '');
+```
 
 空の場合は送信メール件名が設定されます。
 
 ## 自動返信メールの送信元メールアドレス
 
-    define('AUTO_REPLY_FROM_EMAIL', '');
+```php
+define('AUTO_REPLY_FROM_EMAIL', '');
+```
 
 空の場合は送信先メールアドレスが設定されます。
 
@@ -38,7 +50,9 @@ true=>自動返信する、false=>自動返信しない
 
 ## チェックモード
 
-    define('CHECK_MODE', true);
+```php
+define('CHECK_MODE', true);
+```
 
 true=>チェックモードを利用する、false=>チェックモードを利用しない
 
@@ -47,13 +61,17 @@ true=>チェックモードを利用する、false=>チェックモードを利�
 
 ## ファイル添付
 
-    define('FILE', true);
+```php
+define('FILE', true);
+```
 
 true=>ファイル添付機能を有効にする、false=>ファイル添付機能を無効にする
 
 ## ファイル添付を許可する拡張子
 
-    define('FILE_ALLOW_EXTENSION', 'gif,jpg,jpeg,png');
+```php
+define('FILE_ALLOW_EXTENSION', 'gif,jpg,jpeg,png');
+```
 
 カンマ区切りで複数の拡張子を設定可能です。
 
@@ -62,13 +80,17 @@ true=>ファイル添付機能を有効にする、false=>ファイル添付機�
 
 # ファイル添付の1ファイルの上限サイズ（Byte）
 
-    define('FILE_MAX_SIZE', 512000);
+```php
+define('FILE_MAX_SIZE', 512000);
+```
 
 * 例）512000Bytes = 500KB
 
 # 添付ファイルのファイル保存期間（秒）
 
-    define('FILE_RETENTION_PERIOD', 1800);
+```php
+define('FILE_RETENTION_PERIOD', 1800);
+```
 
 * 例）30分 = 1800秒
 
@@ -76,13 +98,17 @@ true=>ファイル添付機能を有効にする、false=>ファイル添付機�
 
 # CSVファイル出力
 
-    define('CSV_OUTPUT', false);
+```php
+define('CSV_OUTPUT', false);
+```
 
 true=>CSV出力を利用する、false=>CSV出力を利用しない
 
 ## アクセス拒否
 
-    define('DENY_HOST', '');
+```php
+define('DENY_HOST', '');
+```
 
 拒否ホスト名またはIPアドレスを正規表現で記述（複数あれば「|」（パイプ）で区切る）
 
@@ -94,4 +120,4 @@ true=>CSV出力を利用する、false=>CSV出力を利用しない
 
 上記に紹介した以外にも設定を変更可能な項目があります。
 
-詳しくは ./conf/config.php をご覧ください。
+詳しくは `conf/config.php` をご確認ください。
